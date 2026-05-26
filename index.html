@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./icons8-ms-word-48.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <title>Mini MS Word</title>
+</head>
+<body>
+
+
+<div class="container">
+    <h1>Mini MS Word💚</h1>
+  
+  <div class="btns">
+    <select id="size">
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="14">14</option>
+        <option value="16">16</option>
+        <option value="18">18</option>
+        <option value="20">20</option>
+        <option value="22">22</option>
+        <option value="24">24</option>
+        <option value="26">26</option>
+        <option value="28">28</option>
+        <option value="36">36</option>
+        <option value="48">48</option>
+        <option value="72">72</option>
+    </select>
+    
+    <button id="bold"><b>B</b></button>
+    <button id="italic"><i>I</i></button>
+    <button id="underline"><u>U</u></button>
+    <button id="clear">Clear</button>
+    <input type="color" id="color">
+
+    <select id="font">
+        <option value="Select Font">Select Font</option>
+         <option value="Calibri">Calibri</option>
+          <option value="Algerian">Algerian</option>
+           <option value="AaSansOutline">AaSansOutline</option>
+             <option value="Atricx OCRB">Atricx OCRB</option>
+           <option value="Century Schoolbook">Century Schoolbook</option>
+          <option value="Castellar">Castellar</option>
+         <option value="Fixedsys">Fixedsys</option>
+        <option value="Gabriola">Gabriola</option>
+       <option value="Informal Roman">Informal Roman</option>
+       <option value="Forte">Forte</option>
+         <option value="Eras Bold ITC">Eras Bold ITC</option>
+          <option value="Ebrima">Ebrima</option>
+           <option value="Courier New">Courier New</option>
+             <option value="Harlow Solid Italic">Harlow Solid Italic</option>
+           <option value="French Script MT">French Script MT</option>
+          <option value="Javanese Text">Javanese Text</option>
+         <option value="Kristen ITC">Kristen ITC</option>
+        <option value="Lucida Calligraphy">Lucida Calligraphy</option>
+       <option value="MV Boli">MV Boli</option>
+    </select>
+    <img src="./icons8-paint-bucket-30.png" width="30px" height="30px" id="bucket">
+    <input type="color" id="bg">
+
+    <button id="left"><img src="./icons8-align-left-30.png" width="15"></button>
+    <button id="center"><img src="./icons8-align-center-30.png" width="15"></button>
+    <button id="right"><img src="./icons8-align-right-30.png" width="15"></button>
+    <button id="justify"><img src="./icons8-align-justify-30.png" width="15"></button>
+    
+  </div>
+
+   <p id="para" contenteditable="true">
+        Type Something here...
+   </p>
+ 
+</div>
+
+    <script src="./app.js"></script>
+</body>
+</html>
